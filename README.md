@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Anshul Nangru
 
-🎓 BCA Student | 💻 Developer | 🧠 Machine Learning Enthusiast | Generative AI   
+💻 Developer | 🧠 Machine Learning Enthusiast | Generative AI   
 🌍 From India | 🏋️‍♂️ Fitness Oriented | 🧩 Constant Learner  
 
 ---
